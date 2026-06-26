@@ -1,0 +1,223 @@
+[
+  {
+    "id": "m_solo_saas_clinic",
+    "title": "1인 SaaS 그로스 클리닉",
+    "category": "founder",
+    "hostId": "h_minseo",
+    "date": "2026-07-09T19:30:00+09:00",
+    "duration": 120,
+    "region": "서울 · 성수",
+    "venue": "성수 헤이그라운드 7층 라운지",
+    "fee": 25000,
+    "capacity": 8,
+    "attendees": [
+      "박지훈",
+      "이유나",
+      "정서연"
+    ],
+    "summary": "혼자 만든 SaaS의 지표를 들고 와서 함께 다음 한 수를 찾는 소수 정예 클리닉.",
+    "description": "각자 운영 중인 1인 SaaS의 핵심 지표(가입·활성·이탈·매출)를 가져옵니다. 한 명씩 5분 현황 공유 후, 호스트와 참가자들이 다음 30일 동안 시도할 한 가지 실험을 함께 정합니다. 숫자를 솔직하게 까는 자리라 정원을 8명으로 제한합니다.\n\n준비물: 노트북, 최근 4주 핵심 지표 1장.",
+    "tags": [
+      "SaaS",
+      "그로스",
+      "지표",
+      "리텐션"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_pricing_workshop",
+    "title": "프리랜서 단가 협상 워크숍",
+    "category": "freelance",
+    "hostId": "h_jihoon",
+    "date": "2026-07-12T14:00:00+09:00",
+    "duration": 180,
+    "region": "서울 · 합정",
+    "venue": "합정 코워킹 스페이스 '데스크'",
+    "fee": 40000,
+    "capacity": 12,
+    "attendees": [
+      "한태양",
+      "정서연"
+    ],
+    "summary": "\"얼마 부르지\"에서 끝나는 협상은 그만. 실제 견적서를 같이 뜯어봅니다.",
+    "description": "프리랜서가 가장 많이 손해 보는 지점은 협상 테이블입니다. 실제 프로젝트 메일과 견적서를 익명화해 함께 분석하고, 단가를 올리는 멘트와 범위를 지키는 계약 문구를 실습합니다.\n\n역할극으로 직접 협상해 보고 피드백을 받습니다.",
+    "tags": [
+      "단가",
+      "협상",
+      "계약서",
+      "포트폴리오"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_weekend_ship",
+    "title": "주말 출시 클럽 #14",
+    "category": "side",
+    "hostId": "h_yuna",
+    "date": "2026-07-05T10:00:00+09:00",
+    "duration": 300,
+    "region": "온라인 · Zoom",
+    "venue": "온라인 (참가 확정 후 링크 발송)",
+    "fee": 0,
+    "capacity": 20,
+    "attendees": [
+      "김민서",
+      "최도형",
+      "한태양",
+      "정서연"
+    ],
+    "summary": "토요일 오전, 각자 만들던 사이드프로젝트를 '오늘 안에' 출시까지.",
+    "description": "오전 10시에 모여 각자 목표를 선언하고, 다섯 시간 동안 함께 작업합니다. 중간 체크인 2회, 마지막엔 라이브 데모. 완벽하지 않아도 좋으니 '출시' 버튼을 누르는 게 목표입니다.\n\n매달 둘째 주 토요일에 열리는 무료 모임입니다.",
+    "tags": [
+      "인디해커",
+      "출시",
+      "사이드프로젝트",
+      "온라인"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_demoday_rehearsal",
+    "title": "데모데이 피칭 리허설 나이트",
+    "category": "demoday",
+    "hostId": "h_dohyung",
+    "date": "2026-07-18T19:00:00+09:00",
+    "duration": 150,
+    "region": "서울 · 역삼",
+    "venue": "역삼 디캠프 지하 1층",
+    "fee": 15000,
+    "capacity": 10,
+    "attendees": [
+      "김민서",
+      "이유나"
+    ],
+    "summary": "투자자 앞에 서기 전, 5분 피치를 실전처럼 깎아내는 모의 무대.",
+    "description": "다가오는 데모데이를 준비하는 팀을 위한 모의 피칭. 한 팀당 5분 발표 + 5분 날카로운 Q&A를 진행하고, 슬라이드 구성과 전달 방식에 대한 구체적 피드백을 드립니다.\n\n발표 영상 녹화본을 제공하니 복기용으로 활용하세요.",
+    "tags": [
+      "피칭",
+      "투자",
+      "데모데이",
+      "스토리텔링"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_solo_ops_automation",
+    "title": "혼자서도 굴러가는 비즈니스 자동화",
+    "category": "founder",
+    "hostId": "h_seoyeon",
+    "date": "2026-07-22T20:00:00+09:00",
+    "duration": 90,
+    "region": "온라인 · Zoom",
+    "venue": "온라인 (참가 확정 후 링크 발송)",
+    "fee": 12000,
+    "capacity": 25,
+    "attendees": [
+      "박지훈"
+    ],
+    "summary": "노션·자동화 툴로 1인 비즈니스의 반복 업무를 덜어내는 실전 셋업.",
+    "description": "결제, 온보딩, 고객 응대까지 — 1인 사업자가 매일 반복하는 일을 자동화한 실제 사례를 공유합니다. 노션, Zapier, 간단한 스크립트를 조합해 '나 없이도 돌아가는' 루틴을 만드는 법을 보여드려요.",
+    "tags": [
+      "자동화",
+      "노션",
+      "1인비즈니스",
+      "노마드"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_freelance_dev_money",
+    "title": "개발 프리랜서 돈 관리 라운드테이블",
+    "category": "freelance",
+    "hostId": "h_taeyang",
+    "date": "2026-07-26T15:00:00+09:00",
+    "duration": 120,
+    "region": "서울 · 선릉",
+    "venue": "선릉 스터디카페 모임룸 B",
+    "fee": 20000,
+    "capacity": 8,
+    "attendees": [
+      "박지훈",
+      "정서연"
+    ],
+    "summary": "견적·세금·비수기 — 개발 프리랜서의 현금 흐름을 솔직하게 까는 자리.",
+    "description": "월 단위로 들쭉날쭉한 프리랜서의 수입을 어떻게 관리할지 함께 이야기합니다. 견적 산정 기준, 부가세·종합소득세 대비, 비수기 버티는 법까지. 숫자를 공유할 수 있는 사람만 오세요(익명 OK).",
+    "tags": [
+      "프리랜서",
+      "세금",
+      "현금흐름",
+      "개발"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_indie_retro",
+    "title": "인디 메이커 월간 회고",
+    "category": "side",
+    "hostId": "h_yuna",
+    "date": "2026-08-01T19:30:00+09:00",
+    "duration": 100,
+    "region": "서울 · 연남",
+    "venue": "연남동 작은 책방 '겹겹'",
+    "fee": 10000,
+    "capacity": 12,
+    "attendees": [
+      "김민서"
+    ],
+    "summary": "이번 달 만든 것, 멈춘 것, 배운 것을 나누는 따뜻한 회고 모임.",
+    "description": "혼자 만들다 보면 잘 가고 있는지 알기 어렵습니다. 한 달에 한 번 모여 각자의 진척을 공유하고, 막힌 지점에 대해 서로 질문을 던집니다. 평가가 아니라 응원과 회고가 목적인 자리예요.",
+    "tags": [
+      "회고",
+      "인디해커",
+      "커뮤니티"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_first_customer",
+    "title": "첫 고객 만들기: 0원에서 첫 매출까지",
+    "category": "founder",
+    "hostId": "h_minseo",
+    "date": "2026-08-06T19:00:00+09:00",
+    "duration": 120,
+    "region": "서울 · 성수",
+    "venue": "성수 헤이그라운드 7층 라운지",
+    "fee": 30000,
+    "capacity": 10,
+    "attendees": [],
+    "summary": "마케팅 예산 없이 첫 유료 고객을 만든 방법을 단계별로 분해합니다.",
+    "description": "제품은 만들었는데 살 사람이 없는 분들을 위한 워크숍. 광고 없이 첫 10명의 유료 고객을 만든 실제 경로를 역추적하고, 각자 자기 제품에 맞는 '첫 고객 가설'을 세워 봅니다.\n\n끝나고 2주 뒤 온라인 후속 체크인이 있습니다.",
+    "tags": [
+      "세일즈",
+      "첫고객",
+      "0to1",
+      "founder"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80"
+  },
+  {
+    "id": "m_portfolio_teardown",
+    "title": "포트폴리오 공개 첨삭 나이트",
+    "category": "freelance",
+    "hostId": "h_jihoon",
+    "date": "2026-08-13T19:30:00+09:00",
+    "duration": 120,
+    "region": "온라인 · Zoom",
+    "venue": "온라인 (참가 확정 후 링크 발송)",
+    "fee": 18000,
+    "capacity": 15,
+    "attendees": [
+      "한태양"
+    ],
+    "summary": "내 포트폴리오, 클라이언트 눈엔 어떻게 보일까? 실시간 공개 첨삭.",
+    "description": "지원자 중 신청한 분의 포트폴리오를 화면에 띄우고 실시간으로 첨삭합니다. 무엇을 보여주고 무엇을 덜어내야 하는지, 클라이언트의 시선으로 함께 봅니다. 첨삭받지 않더라도 관전만으로 배울 게 많아요.",
+    "tags": [
+      "포트폴리오",
+      "디자인",
+      "프리랜서",
+      "첨삭"
+    ],
+    "coverUrl": "https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80"
+  }
+]

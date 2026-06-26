@@ -1,0 +1,6 @@
+[
+  { "id": "founder", "name": "1인 기업가", "emoji": "🚀" },
+  { "id": "side", "name": "사이드프로젝트", "emoji": "🧪" },
+  { "id": "freelance", "name": "프리랜서", "emoji": "💼" },
+  { "id": "demoday", "name": "데모데이", "emoji": "🎤" }
+]

@@ -1,0 +1,176 @@
+@import "tailwindcss";
+
+@theme {
+  /* Flame palette — Mistral orange → Raycast flame */
+  --color-flame-50: #fff6e9;
+  --color-flame-100: #ffe9c7;
+  --color-flame-200: #ffd391;
+  --color-flame-300: #ffb020;
+  --color-flame-400: #ff8a2b;
+  --color-flame-500: #fa520f;
+  --color-flame-600: #fa320f;
+  --color-flame-700: #d4250b;
+
+  /* Cool-gray web-2.0 neutrals (2010 vibe) */
+  --color-canvas: #e9edf2;
+  --color-surface: #ffffff;
+  --color-ink: #333333;
+  --color-muted: #666666;
+  --color-faint: #999999;
+  --color-line: #c4ccd6;
+  --color-webblue: #1559b0;
+
+  /* Old-school Korean web font stack (Dotum/Gulim) */
+  --font-sans: "돋움", Dotum, "굴림", Gulim, "맑은 고딕", "Malgun Gothic",
+    "Apple SD Gothic Neo", sans-serif;
+
+  --radius-card: 4px;
+
+  --shadow-soft: 0 1px 3px rgba(0, 0, 0, 0.18);
+  --shadow-lift: 1px 2px 4px rgba(0, 0, 0, 0.22);
+}
+
+@layer base {
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 13px;
+    letter-spacing: normal;
+    line-height: 1.55;
+  }
+  ::selection {
+    background: var(--color-flame-300);
+    color: #fff;
+  }
+  *:focus-visible {
+    outline: 1px dotted var(--color-flame-600);
+    outline-offset: 1px;
+  }
+}
+
+@layer components {
+  /* Glossy orange gradient — web-2.0 style, vertical with sheen */
+  .flame-gradient {
+    background-image: linear-gradient(
+      to bottom,
+      #ffc04d 0%,
+      #fa720f 48%,
+      #ef4f0c 100%
+    );
+  }
+  /* "gradient text" downgraded to a flat bold orange for the old look */
+  .flame-text {
+    color: var(--color-flame-600);
+  }
+
+  /* Buttons — beveled, glossy, bordered */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    font-weight: 700;
+    border-radius: 3px;
+    padding: 0.45rem 0.95rem;
+    font-size: 0.8rem;
+    line-height: 1.2;
+    transition: filter 0.1s ease;
+    cursor: pointer;
+    border: 1px solid transparent;
+    white-space: nowrap;
+  }
+  .btn:hover {
+    filter: brightness(1.04);
+  }
+  .btn:active {
+    filter: brightness(0.95);
+  }
+  .btn-primary {
+    color: #fff;
+    background-image: linear-gradient(to bottom, #ff9a3d 0%, #fa520f 100%);
+    border-color: #c2400a;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.25);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.45);
+  }
+  .btn-secondary {
+    background-image: linear-gradient(to bottom, #ffffff 0%, #dde2e9 100%);
+    border-color: #9aa6b4;
+    color: #333;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.8);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  }
+  .btn-ghost {
+    background: transparent;
+    color: var(--color-webblue);
+    text-decoration: underline;
+  }
+  .btn-ghost:hover {
+    color: var(--color-flame-600);
+  }
+
+  /* Surfaces — bordered panels with a slight gray drop shadow */
+  .card {
+    background: var(--color-surface);
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-card);
+    box-shadow: var(--shadow-soft);
+  }
+
+  /* Form fields — inset, boxy */
+  .field {
+    width: 100%;
+    background: #fff;
+    border: 1px solid #9aa6b4;
+    border-radius: 2px;
+    padding: 0.45rem 0.55rem;
+    font-size: 0.82rem;
+    color: var(--color-ink);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.12);
+  }
+  .field::placeholder {
+    color: var(--color-faint);
+  }
+  .field:focus {
+    outline: none;
+    border-color: var(--color-flame-400);
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.12),
+      0 0 4px rgba(250, 82, 15, 0.4);
+  }
+  .label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: #444;
+    margin-bottom: 0.3rem;
+  }
+
+  /* Classic red "NEW" flag */
+  .badge-new {
+    display: inline-flex;
+    align-items: center;
+    background-image: linear-gradient(to bottom, #ff5a5a 0%, #d81616 100%);
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    padding: 0.1rem 0.35rem;
+    border-radius: 2px;
+    border: 1px solid #a51010;
+    text-shadow: 0 -1px 0 rgba(0, 0, 0, 0.3);
+  }
+}
+
+@keyframes rt-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate-fade-up {
+  animation: rt-fade-up 0.3s ease both;
+}

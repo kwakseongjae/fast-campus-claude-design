@@ -1,0 +1,98 @@
+[
+  {
+    "id": "r1",
+    "meetupId": "m_solo_saas_clinic",
+    "userName": "이유나",
+    "rating": 5,
+    "createdAt": "2026-05-20",
+    "body": "지표를 솔직하게 까는 분위기라 형식적인 네트워킹 모임과 완전히 달랐어요. 다음 한 달 실험을 명확하게 정하고 돌아왔습니다."
+  },
+  {
+    "id": "r2",
+    "meetupId": "m_solo_saas_clinic",
+    "userName": "정서연",
+    "rating": 5,
+    "createdAt": "2026-04-11",
+    "body": "8명이라 한 명도 빠짐없이 피드백을 받았습니다. 민서님 진행이 군더더기 없어요."
+  },
+  {
+    "id": "r3",
+    "meetupId": "m_solo_saas_clinic",
+    "userName": "박지훈",
+    "rating": 4,
+    "createdAt": "2026-03-28",
+    "body": "내용은 알찼는데 시간이 조금 부족했어요. 2시간이 순식간에 지나갑니다."
+  },
+  {
+    "id": "r4",
+    "meetupId": "m_pricing_workshop",
+    "userName": "한태양",
+    "rating": 5,
+    "createdAt": "2026-05-30",
+    "body": "역할극으로 직접 협상해 본 게 컸어요. 바로 다음 견적부터 단가를 올려 불렀습니다."
+  },
+  {
+    "id": "r5",
+    "meetupId": "m_pricing_workshop",
+    "userName": "정서연",
+    "rating": 4,
+    "createdAt": "2026-05-02",
+    "body": "실제 견적서를 뜯어보는 구성이 좋았습니다. 계약 문구 템플릿을 받은 것만으로 본전 뽑음."
+  },
+  {
+    "id": "r6",
+    "meetupId": "m_weekend_ship",
+    "userName": "최도형",
+    "rating": 5,
+    "createdAt": "2026-06-08",
+    "body": "혼자였으면 절대 못 끝냈을 걸 다섯 시간 만에 출시했어요. 라이브 데모 압박이 의외로 동력이 됩니다."
+  },
+  {
+    "id": "r7",
+    "meetupId": "m_weekend_ship",
+    "userName": "한태양",
+    "rating": 5,
+    "createdAt": "2026-05-11",
+    "body": "무료인데 퀄리티가 이래도 되나 싶어요. 매달 나갈 생각입니다."
+  },
+  {
+    "id": "r8",
+    "meetupId": "m_demoday_rehearsal",
+    "userName": "김민서",
+    "rating": 4,
+    "createdAt": "2026-04-22",
+    "body": "Q&A가 진짜 날카로워서 본 무대가 오히려 편했습니다. 녹화본 복기 강추."
+  },
+  {
+    "id": "r9",
+    "meetupId": "m_demoday_rehearsal",
+    "userName": "이유나",
+    "rating": 5,
+    "createdAt": "2026-03-15",
+    "body": "5분 안에 핵심만 남기는 법을 배웠어요. 슬라이드 절반을 덜어냈습니다."
+  },
+  {
+    "id": "r10",
+    "meetupId": "m_freelance_dev_money",
+    "userName": "박지훈",
+    "rating": 5,
+    "createdAt": "2026-06-01",
+    "body": "세금과 비수기 얘기를 이렇게 솔직하게 나누는 자리는 처음이었어요. 익명이라 더 깊은 얘기가 나왔습니다."
+  },
+  {
+    "id": "r11",
+    "meetupId": "m_indie_retro",
+    "userName": "김민서",
+    "rating": 5,
+    "createdAt": "2026-06-12",
+    "body": "평가가 아니라 회고라는 게 핵심. 멈춘 프로젝트를 다시 켤 용기를 얻었습니다."
+  },
+  {
+    "id": "r12",
+    "meetupId": "m_solo_ops_automation",
+    "userName": "박지훈",
+    "rating": 4,
+    "createdAt": "2026-05-25",
+    "body": "바로 따라 할 수 있는 자동화 예시가 많았어요. 온라인이라 부담 없이 참여했습니다."
+  }
+]
